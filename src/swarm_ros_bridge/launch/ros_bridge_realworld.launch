@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="swarm_ros_bridge" type="bridge_node" name="swarm_bridge_node1" output="screen" >
+    <rosparam command="load" file="$(find swarm_ros_bridge)/config/ros_topics1_realworld.yaml" />
+  </node>
+
+  <node pkg="swarm_ros_bridge" type="bridge_node" name="swarm_bridge_node2" output="screen" >
+    <rosparam command="load" file="$(find swarm_ros_bridge)/config/ros_topics2_realworld.yaml" />
+  </node>
+
+</launch>
